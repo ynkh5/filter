@@ -1,0 +1,46 @@
+FILTER – WEBSITE
+================
+
+Inhalt dieses Ordners
+---------------------
+index.html            Die Startseite
+impressum.html        Platzhalter – muss befüllt werden
+datenschutz.html      Platzhalter – muss befüllt werden
+erstinformation.html  Platzhalter – muss befüllt werden
+style.css             Gestaltung
+script.js             Menü, Leistungs-Kacheln, Werte
+fonts/                Schrift Manrope (lokal, keine Google-Server; Lizenz: SIL Open Font License)
+img/                  Bilder (komprimiert als WebP)
+
+
+VOR DEM LIVEGANG ERSETZEN
+-------------------------
+Mit "Suchen & Ersetzen" in einem Texteditor (z. B. VS Code, TextEdit im Nur-Text-Modus):
+
+1. https://BUCHUNGSLINK-EINTRAGEN  ->  Dein Buchungslink (z. B. Calendly/Cal.com)
+   kommt 3x in index.html vor
+
+2. E-MAIL-EINTRAGEN  ->  Deine E-Mail-Adresse
+   kommt in allen 4 HTML-Dateien im Footer vor
+
+3. Impressum, Datenschutz, Erstinformation mit den geprüften Texten befüllen
+   (und die Zeile  <meta name="robots" content="noindex">  dort danach entfernen)
+
+4. Hero-Bild: img/hero-1920.webp und img/hero-900.webp sind vorläufig.
+   Das Originalfoto aus dem Design war zu groß zum Übernehmen.
+   Einfach durch Dein Foto ersetzen (gleiche Dateinamen, Querformat,
+   ca. 1920 bzw. 900 Pixel breit).
+
+
+HOCHLADEN – VARIANTE A: NETLIFY (empfohlen, kostenlos)
+-----------------------------------------------------
+1. Konto auf netlify.com anlegen
+2. "Add new site" -> "Deploy manually" -> diesen ganzen Ordner per Drag & Drop hineinziehen
+3. "Domain management" -> "Add a domain" -> Deine Domain eintragen
+4. Netlify zeigt Dir DNS-Einträge an -> diese beim Domain-Anbieter eintragen
+5. HTTPS wird automatisch eingerichtet (kann bis zu 24 h dauern)
+
+HOCHLADEN – VARIANTE B: WEBSPACE BEIM DOMAIN-ANBIETER
+----------------------------------------------------
+Alle Dateien und Ordner per FTP/Dateimanager in das Hauptverzeichnis
+(oft "htdocs" oder "public_html") hochladen. SSL-Zertifikat im Kundenmenü aktivieren.
